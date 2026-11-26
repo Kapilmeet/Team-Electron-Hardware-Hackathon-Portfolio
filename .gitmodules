@@ -1,0 +1,12 @@
+[submodule "LineFollower"]
+	path = LineFollower
+	url = https://github.com/NikunSinghal/LineFollower-.git
+[submodule "AIoT-Cavitation-Detection-and-Adaptive-Control"]
+	path = AIoT-Cavitation-Detection-and-Adaptive-Control
+	url = https://github.com/Kapilmeet/AIoT-Cavitation-Detection-and-Adaptive-Control.git
+[submodule "ARM-PCB"]
+	path = ARM-PCB
+	url = https://github.com/Team-RoboManipal-RoboCup/ARM-PCB.git
+[submodule "CAD-files"]
+	path = CAD-files
+	url = https://github.com/YashYashasZ/CAD-files.git
